@@ -17,7 +17,7 @@ Every factual statement carries one of three standings:
 
 Amounts are in ETH. Times are UTC. Addresses are given in full where they matter and shortened where they are only references. An address is not a person: where a wallet is linked to a name, the basis of that link is stated.
 
-**Sources.** The Snapshot space `rawdao.eth` (27 proposals, 9 Dec 2021 – 31 Oct 2023, all votes) and the Snapshot space of Fingerprints DAO; the Ethereum chain (the RAW Main Vault Safe and its two sibling Safes, the PartyBid, Fractional and Zora contracts, the liquidation wallet, the buyer wallet and the Museum's Safe), read through Blockscout and the Safe Transaction Service; RAW's forum (`discourse.rawdao.xyz`) and website (`rawdao.xyz`) as archived by the Wayback Machine in 2022; RAW's Mirror publication; the posts of @theRAWdao on 𝕏; the surviving channels of the RAW DAO Discord; the #announcements channel of Assembly's Discord; the DT Journal; and the Museum's own public records of the gift.
+**Sources.** The Snapshot space `rawdao.eth` (27 proposals, 9 Dec 2021 – 31 Oct 2023, all votes) and the Snapshot space of Fingerprints DAO; the Ethereum chain (the RAW Main Vault Safe and its two sibling Safes, the PartyBid, Fractional and Zora contracts, the liquidation wallet, the buyer wallet and the Museum's Safe), read through Blockscout and the Safe Transaction Service; RAW's forum (`discourse.rawdao.xyz`) and website (`rawdao.xyz`) as archived by the Wayback Machine in 2022; RAW's Mirror publication; the posts of @theRAWdao on 𝕏; the surviving channels of the RAW DAO Discord; the #announcements channel of Assembly's Discord; the DT Journal; and the Museum's own public records of the gift. And one witness: **Hugo Faz** (HugoFaz in the 6529 network), a member of RAW DAO who sat on its committees and took part in building the collection, and a member of the 6529 community, who helped organise, source, compile and review this record. Where a statement rests on his account alone and not on a public or on-chain record, the text says so.
 
 ---
 
@@ -328,4 +328,4 @@ The works are now held together, in a public museum, because Assembly bought the
   - how Fingerprints' 253 ETH contribution was settled;
   - the donor wallets of Twin Flames #57, the *Carpoolers*, *September 20* and the Bethells work.
 
-The full register of works (Appendix B), with every transaction hash, and the complete votes (Appendix A, and `votos-todos.csv` with all 1,028 individual votes) accompany this text.
+The full register of works (Appendix B), with every transaction hash, and the complete votes (Appendix A, and `data/votes-all.csv` with all 1,028 individual votes) accompany this text.
