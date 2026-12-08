@@ -68,7 +68,36 @@ Amounts are in ETH. Times are UTC. Addresses are given in full where they matter
 
 **Record.**
 - **Membership.** Published on rawdao.xyz (June 2022): hold at least 500 $RAW, join the Discord, authenticate. Members could nominate and vote in curation, work for the DAO and "earn ETH and special roles". $RAW holders numbered 707 on 2 Jul 2022 (Etherscan, quoted in the RAW Discord). [Proven]
-- **Founding artists named in RAW's own texts:** Justin Aversano, Alejandro Cartagena, Michelle Viljoen, Carlo Van de Roer, Henrique D'Amico, Chadwick Tyler and Claudia Pawlak. DT Journal (6 May 2022): "RAW raised 850 ETH with the sale of one artwork and almost 500 members participated… included 17 [photographers] as founding members." [Proven]
+- **Founding artists named in RAW's own texts:** Justin Aversano, Alejandro Cartagena, Michelle Viljoen, Carlo Van de Roer, Henrique D'Amico, Chadwick Tyler and Claudia Pawlak. On 23 May 2022 @theRAWdao called @justinaversano, @halecar2 (Alejandro Cartagena), @lightchronicler (Hans Kemp) and @KumasRizacan (Rizacan) "RAW founding members". DT Journal (6 May 2022): "To build RAW, we had a lot of discussion with the main photographers in the space and included 17 of them as founding members… almost 500 members participated in the DAO formation." [Proven]
+- **The founding photographers on chain.** The incubation proposal reserved part of the first $RAW supply for "photographers (small airdrop + ability to purchase more at cost)". [Proven: Fingerprints forum, *Should Fingerprints incubate RAW DAO?*]
+  - **The airdrop.** On 28 Nov 2021 the distribution wallet [0x7d93Bb57…5B19](https://etherscan.io/address/0x7d93Bb57BFFb5673Fd8796447FfB59599a1a5B19) sent 1,250,000 $RAW through Disperse (tx [0x7d3b80b9…af76](https://etherscan.io/tx/0x7d3b80b9685434701b69fb39316af21bc248b7ef29503fd3a8c5b50e511aaf76)). Five wallets received the large allocations: 619,000; 425,000 (flo.eth); 89,000; 80,000; and 15,000 (vault signer 0x22aF33c9). **22 wallets received 1,000 $RAW each.** [Proven]
+  - The 22 wallets, identified by their ENS name or as the creator wallet of the artist's own works in the register (Appendix B):
+    - Justin Aversano (twinflames.eth)
+    - Alejandro Cartagena (alejandrocartagena.eth)
+    - Michelle Viljoen (michelleviljoen.eth)
+    - Claudia Pawlak (claudiapawlak.eth)
+    - Shane Lavalette (shanelavalette.eth)
+    - Omar Z. Robles (omarzrobles.eth)
+    - Sarah Meyohas (sarahmeyohas.eth)
+    - Barry Sutton (barrysutton.eth)
+    - Cooper Ray (cooperray.eth)
+    - Hans Kemp (hanskemp.eth; lightchronicler.eth resolves to the same wallet)
+    - Rizacan (rizacan.eth)
+    - Carlo Van de Roer: [0xeF0B5449…f45e](https://etherscan.io/address/0xeF0B5449CB5c4FC8D0f4A9421D4A459055d4f45e), creator of *September 20: Set 1 #1* [Inferred: creator wallet]
+    - Chadwick Tyler: [0x3d66c6Ba…De49](https://etherscan.io/address/0x3d66c6Ba3cE3FDC988654D72ED83A478851fDe49), creator of *God's People* [Inferred: creator wallet]
+    - three wallets known only by their ENS name: feralmimesis.eth, glorysk87.eth and lapsus.eth (Lapsus, "RAW member" in RAW's Mirror, 19 Jul 2022)
+    - six wallets with no name on record: [0x81Ad691c…78cb](https://etherscan.io/address/0x81Ad691c7efbB931C03c244DD598FA81d07c78cb) (also the recipient of the 619,000), [0xba517B01…e34d](https://etherscan.io/address/0xba517B018c051Ed2Ed7cF090aFD5C27b6137e34d), [0x853Dc65b…BF88](https://etherscan.io/address/0x853Dc65b4f2390deb2C8aFf1F97ba83B0D6aBF88), [0x50b3AEe4…A9b2](https://etherscan.io/address/0x50b3AEe4AaDaf115c4274bdA7B788572d859A9b2), [0x09D4578c…18C5](https://etherscan.io/address/0x09D4578c35fD1D8939f1C33DE8ebdA06AAf618C5), [0x09885b99…22a6](https://etherscan.io/address/0x09885b996F81122D84332E3f66605F681d9F22a6)
+  - **The PartyBid.** Photographers also became founding members by contributing to the PartyBid for the Community Twin on 23 Nov 2021, receiving $FLAMES and the $RAW that came with them. 1,000 $FLAMES corresponds to about 1 ETH contributed [Inferred: 871,680 $FLAMES were distributed for 871.68 ETH spent]. Photographers whose wallets claimed $FLAMES from the PartyBid [Proven: claim transactions]:
+    - Justin Aversano (twinflames.eth): 6,000, tx [0xc4192cff…c667](https://etherscan.io/tx/0xc4192cff418b48ab3d53bfc102026bf424b913cd23b992c2d0336fcc27a5c667)
+    - Chadwick Tyler (creator wallet): 10,000, tx [0xffca5fe3…7fe6](https://etherscan.io/tx/0xffca5fe30b4759ca515615c4547817ee694656b0ae2613d08ea19f7151f37fe6)
+    - Alejandro Cartagena: 3,000, tx [0xa4f0cc50…52b6](https://etherscan.io/tx/0xa4f0cc50370ece761b4e574fce39c953b696451c7b887d9dd376b1f13c8852b6)
+    - Cooper Ray: 1,069, tx [0x3e650e04…c0c4](https://etherscan.io/tx/0x3e650e04035001b82c0e187ae346c4ea3a14bd37c2d8e95cd8a477e612e6c0c4)
+    - Hans Kemp: 1,000, tx [0x15ab6afb…32f8](https://etherscan.io/tx/0x15ab6afbe1dc1ef56187364af6372d5aa9e63a56ef2fe4ac8fee8f466ef932f8)
+    - Michelle Viljoen: 1,000, tx [0x339bfe31…8fc4](https://etherscan.io/tx/0x339bfe31a4da77647a429a145857577d4b499bc6609811e7bff50cd1c5188fc4)
+    - Hugo Faz (casanua.eth, [0xB26C452e…D8e9](https://etherscan.io/address/0xB26C452e8Ac20aE7445Fcf46b6478D3984f5D8e9)): 1,000, tx [0xffcfdca2…a00b](https://etherscan.io/tx/0xffcfdca2b571beba5d5e45125120ee6ad412f8bc442b53ceca34f95dd670a00b). The $FLAMES were moved to hugofaz.eth on 23 Feb 2022.
+    - Barry Sutton: 500, tx [0xed46e72d…890e](https://etherscan.io/tx/0xed46e72d2da1d99b144918730c8745140a950fe80d57632902a8c6cecd8d890e)
+    - Among the airdrop wallets, glorysk87.eth (1,000), [0x09D4578c…18C5](https://etherscan.io/address/0x09D4578c35fD1D8939f1C33DE8ebdA06AAf618C5) (1,000) and [0x50b3AEe4…A9b2](https://etherscan.io/address/0x50b3AEe4AaDaf115c4274bdA7B788572d859A9b2) (300) also contributed.
+  - The remaining 190 PartyBid wallets are named here only where an ENS name and a public record together identify a photographer. The DT Journal's count of 17 founding photographers and the 22 airdrop wallets do not match exactly, and no public list of the 17 survives. [Unknown: the full list]
 - **Organisation.** All three votes below are Proven.
   - A01, 9–12 Dec 2021, *RAW — Organizational Design*, written by `lucaspon` (HackMD): For 66,610.50, Abstain 500, 59 voters. It set five working areas: governance, internal relations, marketing and PR, curation, finance.
   - A02: a December 2021 compensation budget of 7.5 ETH, of which 2.5 ETH for curation. For 58,160.50, 61 voters.
@@ -76,7 +105,7 @@ Amounts are in ETH. Times are UTC. Addresses are given in full where they matter
 - **Paid work.** [Proven]
   - Contributors were paid monthly, first from area budgets, then by a peer vote (Coordinape) under *Compensation Model 1.0* (A13, 14–17 Mar 2022) and its update (A20, Jul 2022).
   - Payments were made in ETH, USDC and $RAW from the OPEX Safe ([0xBFA8502b…0f7f1](https://etherscan.io/address/0xBFA8502b56E7732d9Bc201d6576d1a3a31C0f7f1)). From April 2022 they also went out as monthly Disperse payments from [0x045792BB…2e15](https://etherscan.io/address/0x045792BB1fc4cA898D627aa7EE7C09AD11742e15) to 51 recipient wallets.
-  - The author of this text was one of RAW's curators: a member from at least April 2022, on the curation committees, and paid for curatorial work for several months.
+  - Hugo Faz, a photographer and a founding member through the PartyBid (above), was one of RAW's curators: on the curation committees, and paid for curatorial work for several months.
 - **Member-artists, counted.** The register (Appendix B) marks an artist as a member only where a public record says so.
   - **Yes (9 artists):** Justin Aversano, Alejandro Cartagena, Michelle Viljoen, Carlo Van de Roer, Chadwick Tyler, Claudia Pawlak, Omar Z. Robles, Shane Lavalette, Fernando Gallegos.
   - **Wallet evidence (17 more tokens):** the artist's creator wallet voted on Snapshot, held $RAW or received a RAW payment, but nothing proves that wallet to be the artist.
