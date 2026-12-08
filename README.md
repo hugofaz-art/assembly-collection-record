@@ -2,7 +2,7 @@
 
 RAW DAO, community curation, and the path of 160 photographs to the 6529 Network Museum (2021–2026). Accession 6529NM.2026.007.
 
-**Status:** draft, under review. Built from public sources (the Ethereum chain through Blockscout, Snapshot, and dated public texts on Mirror, X and Discord), with Hugo Faz, a RAW DAO member who took part in building the collection, as witness, organiser and reviewer.
+**Status:** reviewed by Hugo Faz, 8 Dec 2026. Built from public sources (the Ethereum chain through Blockscout, Snapshot, and dated public texts on Mirror, X and Discord), with Hugo Faz, a RAW DAO member who took part in building the collection, as witness, organiser and reviewer.
 
 ## Read
 
