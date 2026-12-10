@@ -18,7 +18,7 @@ RAW DAO, community curation, and the path of 160 photographs to the 6529 Network
 |---|---|
 | [`data/register-by-work.csv`](data/register-by-work.csv) | 188 rows × 53 columns: the 158 works that entered the RAW Main Vault, plus the 30 museum works that never did. |
 | [`data/votes-all.csv`](data/votes-all.csv) | All 1,028 individual Snapshot votes. |
-| [`data/spam-airdrops.csv`](data/spam-airdrops.csv) | 8 unsolicited tokens excluded from the register. |
+| [`data/spam-airdrops.csv`](data/spam-airdrops.csv) | 12 unsolicited tokens excluded from the register (8 in the acquisitions ledger, 4 found in the Museum's check). |
 
 ## Method
 

@@ -8,7 +8,7 @@ Written 7 Dec 2026. Folder: `NUA local/bench/assembly-essay/registro/`. Everythi
 |---|---|
 | `registro-por-obra.csv` | 188 rows, 53 columns: 158 distinct tokens that entered the RAW Main Vault (non-spam) plus the 30 museum works that never entered it. |
 | `registro-por-obra.md` | The same rows as readable blocks, grouped by decision route and ordered by date. |
-| `spam-airdrops.csv` | 8 unsolicited tokens (NFTLottery, Voiceverse, Flying Land, Gyaku, Atsui Fantasy, Qubits, MKOJ, apyether). |
+| `spam-airdrops.csv` | 12 unsolicited tokens: the 8 in the acquisitions ledger (NFTLottery, Voiceverse, Flying Land, Gyaku, Atsui Fantasy, Qubits, MKOJ, apyether) and 4 the ledger missed, found by the Museum's check in December 2026 (NativePunk.xyz Genesis Items, o-ether.net, poolether.org, ether-blaze.com). |
 | `votacoes.md`, `votos-todos.csv` | The 27 rawdao.eth proposals and the 3 Fingerprints proposals that mention RAW, with all 1,028 votes. `votacoes.md` is written in Portuguese. |
 
 The acquisitions ledger in the working notes has 167 rows. They are 166 distinct tokens: the ENS name `1112383905…9169` appears twice (deposited 14 Oct 2021, left on 17 May 2022, returned 19 May 2022). The register carries it once and records the round trip in its path column. `row_id` is `R` plus the ledger line number (so R103 is absent and the spam rows carry their own numbers in `spam-airdrops.csv`); the 30 non-RAW works are `N` plus their museum schedule number. 166 minus 8 spam = 158.
